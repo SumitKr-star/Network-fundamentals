@@ -25,8 +25,8 @@
 <br>
 <img width="1489" height="441" alt="image" src="https://github.com/user-attachments/assets/a347c62c-f688-4602-a0e3-a9880f19adff" />
 
-* SRC means source <br>
-* DST means destination <br>
+* SRC means source. <br>
+* DST means destination. <br>
 <br>
 <br>
 <img width="1471" height="975" alt="image" src="https://github.com/user-attachments/assets/138de5f7-bca8-4068-9739-eecf32e2b475" />
