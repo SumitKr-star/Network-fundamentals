@@ -96,12 +96,3 @@ Unlike a Hub, a Switch sends data only to the intended destination device using 
 <img width="1528" height="1078" alt="image" src="https://github.com/user-attachments/assets/d0ca21c5-9e00-42e6-bc42-4f2da99758b9" />
 <br>
 <br>
-
-# OSI Model :-
-<img width="1709" height="927" alt="image" src="https://github.com/user-attachments/assets/5525ede5-570d-4b1b-b2c8-275c2748d782" />
-
-
-
-
-
-
